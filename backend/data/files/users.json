@@ -1,0 +1,10 @@
+[
+  {
+    "id": "0629ba51-d3c1-41d8-aea9-fbf4d8c87be1",
+    "name": "Prabhu",
+    "email": "prabhu123@gmail.com",
+    "passwordHash": "$2a$10$te1P9Wjr/8j/amD0H0EnUOSnQehlvaRbXNN8SOM1wg17zSKpxUAya",
+    "role": "admin",
+    "created_at": "2026-02-28T04:26:46.714Z"
+  }
+]

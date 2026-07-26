@@ -1,0 +1,107 @@
+[
+  {
+    "id": "9f5dbe32-07ee-4771-b366-612d0b1438cb",
+    "teacher_id": "08fda780-0e1c-4b9f-986f-354010ce588d",
+    "section_id": "b9733730-cd53-4429-b8dc-b5b2e27e7baa",
+    "subject_id": "b6fa58da-7eb9-4afb-b992-817bdfd3d9a7",
+    "created_at": "2025-11-08T04:40:54.346Z"
+  },
+  {
+    "id": "ff5fd231-c313-4da0-abb0-760e478596eb",
+    "teacher_id": "08fda780-0e1c-4b9f-986f-354010ce588d",
+    "section_id": "b9733730-cd53-4429-b8dc-b5b2e27e7baa",
+    "subject_id": "3e9936a7-e929-4edd-ba37-13fc91ce8d74",
+    "created_at": "2025-11-08T04:47:26.896Z"
+  },
+  {
+    "id": "64b2fcb0-d954-4503-a364-9e533162b8eb",
+    "teacher_id": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+    "section_id": "f891e1ba-d2ae-4d5b-943c-174b97b11153",
+    "subject_id": "70d1694d-fcd1-4e77-b583-89f494ac0fe5",
+    "created_at": "2025-11-08T05:10:40.514Z"
+  },
+  {
+    "id": "c08d4bb5-c2bf-4af9-8c66-fee65bd0e941",
+    "teacher_id": "0e4461f0-b956-4846-a9be-5054717086e2",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "23ff5de4-72b0-4b21-8a6e-f09b630114a2",
+    "created_at": "2025-11-08T05:34:35.961Z"
+  },
+  {
+    "id": "14ac84d4-5a7d-48af-8c31-a46a1e2d4787",
+    "teacher_id": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+    "created_at": "2025-11-08T05:53:42.490Z"
+  },
+  {
+    "id": "d0b8fb97-c544-4c1c-b366-e8910a641a24",
+    "teacher_id": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "486053d8-64ea-44f5-b4e1-67129bdcd1ca",
+    "created_at": "2025-11-08T05:54:26.360Z"
+  },
+  {
+    "id": "607ad19c-c074-4cf3-be72-8ba666de9290",
+    "teacher_id": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+    "created_at": "2025-11-08T05:55:03.568Z"
+  },
+  {
+    "id": "252ba2e5-25be-4be5-bef2-901fae8f4bd4",
+    "teacher_id": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+    "created_at": "2025-11-18T12:45:57.081Z"
+  },
+  {
+    "id": "e5a26aae-f8f5-430c-9f3e-d9c203915c18",
+    "teacher_id": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "70d1694d-fcd1-4e77-b583-89f494ac0fe5",
+    "created_at": "2025-11-18T13:18:19.456Z"
+  },
+  {
+    "id": "be2e61fc-700d-4ede-9400-334b856b04f7",
+    "teacher_id": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "70d1694d-fcd1-4e77-b583-89f494ac0fe5",
+    "created_at": "2025-11-18T13:18:45.939Z"
+  },
+  {
+    "id": "27dd038c-490c-46a3-9663-5aa65e0364d7",
+    "teacher_id": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+    "created_at": "2025-11-18T13:20:31.254Z"
+  },
+  {
+    "id": "ef3fd348-25fa-4560-8115-e709579ce481",
+    "teacher_id": "a9294a92-bfd9-4996-a099-d77ff4340744",
+    "class_id": "85fdacbb-fa25-4f3b-8e98-1d72edcd378e",
+    "subject_id": "97d59662-658c-47f3-a261-8fe07698a944",
+    "created_at": "2026-02-27T14:37:36.624Z"
+  },
+  {
+    "id": "0d4f88cc-9cae-4aab-90cc-3bcad3a642e9",
+    "teacher_id": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+    "class_id": "853fe4ea-7de6-4d54-b05e-627a83d83e8a",
+    "subject_id": "3c4ffa0c-ae23-47fa-a104-149b8b39e227",
+    "created_at": "2026-02-28T04:28:13.591Z"
+  },
+  {
+    "id": "5b2d35c9-d5c4-489a-a0a4-4ea87fac4257",
+    "teacher_id": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+    "class_id": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+    "subject_id": "b4dd1b43-def3-4699-a96f-5850e57589a4",
+    "created_at": "2026-03-23T16:08:23.199Z"
+  },
+  {
+    "id": "ec46256a-f232-4bdb-8c36-ab8d0628b6b0",
+    "teacher_id": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+    "class_id": "41452e62-9653-4141-95b8-838660e1c074",
+    "subject_id": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+    "created_at": "2026-03-23T16:11:35.352Z"
+  }
+]

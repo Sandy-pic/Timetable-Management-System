@@ -1,0 +1,79 @@
+[
+  {
+    "id": "0e4461f0-b956-4846-a9be-5054717086e2",
+    "name": "Gayathiri S",
+    "email": "gayathiri@gmail.com",
+    "phone": "1767352842",
+    "department": "CSE",
+    "qualification": "M.E CSE",
+    "experience_years": 5,
+    "status": "active",
+    "created_at": "2025-11-08T05:04:42.709Z"
+  },
+  {
+    "id": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+    "name": "Boopathirajan",
+    "email": "boopAthi@gmail.com",
+    "phone": "7856829743",
+    "department": "CSE",
+    "qualification": "m.tECH",
+    "experience_years": 1,
+    "status": "active",
+    "created_at": "2025-11-08T05:05:45.839Z"
+  },
+  {
+    "id": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+    "name": "Kanagasabapathi ",
+    "email": "kanaga@gmail.com",
+    "phone": "2886345698",
+    "department": "ECE",
+    "qualification": "M.tech",
+    "experience_years": 4,
+    "status": "active",
+    "created_at": "2025-11-08T05:06:43.628Z"
+  },
+  {
+    "id": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+    "name": "Jayalakshimi",
+    "email": "jaya@gmail.com",
+    "phone": "2456454234",
+    "department": "CSE",
+    "qualification": "Ph.D",
+    "experience_years": 3,
+    "status": "active",
+    "created_at": "2025-11-08T05:07:24.984Z"
+  },
+  {
+    "id": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+    "name": "Prabhu",
+    "email": "phabhu@gmail.com",
+    "phone": "7689546789",
+    "department": "CSE",
+    "qualification": "M.Tech",
+    "experience_years": 8,
+    "status": "active",
+    "created_at": "2025-11-08T05:08:16.002Z"
+  },
+  {
+    "id": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+    "name": "Michael Stalin P",
+    "email": "michael123@gmail.com",
+    "phone": "3546587678",
+    "department": "CSE",
+    "qualification": "M.Tech",
+    "experience_years": 4,
+    "status": "active",
+    "created_at": "2025-11-18T12:44:48.279Z"
+  },
+  {
+    "id": "a9294a92-bfd9-4996-a099-d77ff4340744",
+    "name": "gayathiri G",
+    "email": "gayau456@gmail.com",
+    "phone": "7897908097",
+    "department": "CSE",
+    "qualification": "M.tech",
+    "experience_years": 3,
+    "status": "active",
+    "created_at": "2026-02-27T14:35:25.825Z"
+  }
+]

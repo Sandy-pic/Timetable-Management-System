@@ -1,0 +1,52 @@
+[
+  {
+    "id": "feff8f75-7af8-4343-b536-70d30dc351d9",
+    "teacher_id": "0e4461f0-b956-4846-a9be-5054717086e2",
+    "date": "2025-11-19",
+    "status": "present",
+    "check_in_time": "08:05",
+    "check_out_time": "16:30",
+    "notes": "",
+    "created_at": "2025-11-19T02:35:55.226Z"
+  },
+  {
+    "id": "100af16f-c9da-4d21-a8f7-9626854819a7",
+    "teacher_id": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+    "date": "2025-11-19",
+    "status": "absent",
+    "check_in_time": "",
+    "check_out_time": "",
+    "notes": "",
+    "created_at": "2025-11-19T02:41:31.191Z"
+  },
+  {
+    "id": "7c86e97d-8670-4a01-8a34-6289aa28ddb4",
+    "teacher_id": "0e4461f0-b956-4846-a9be-5054717086e2",
+    "date": "2025-11-19",
+    "status": "present",
+    "check_in_time": "",
+    "check_out_time": "",
+    "notes": "",
+    "created_at": "2025-11-19T04:15:32.622Z"
+  },
+  {
+    "id": "632f3511-be96-482a-a370-a00df33f36e7",
+    "teacher_id": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+    "date": "2025-11-19",
+    "status": "present",
+    "check_in_time": "",
+    "check_out_time": "",
+    "notes": "",
+    "created_at": "2025-11-19T04:27:20.212Z"
+  },
+  {
+    "id": "f5ae860e-bf02-4690-ba76-b265b945a176",
+    "teacher_id": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+    "date": "2026-03-23",
+    "status": "present",
+    "check_in_time": "",
+    "check_out_time": "",
+    "notes": "",
+    "created_at": "2026-03-23T16:10:41.930Z"
+  }
+]

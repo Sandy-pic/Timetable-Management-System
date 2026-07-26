@@ -1,0 +1,142 @@
+[
+  {
+    "id": "23ff5de4-72b0-4b21-8a6e-f09b630114a2",
+    "name": "rep",
+    "code": "23CSR503",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 2,
+    "type": "theory",
+    "created_at": "2025-11-08T05:34:30.280Z"
+  },
+  {
+    "id": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+    "name": "Flat",
+    "code": "23bfsd099",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 2,
+    "type": "theory",
+    "created_at": "2025-11-08T05:53:18.138Z"
+  },
+  {
+    "id": "486053d8-64ea-44f5-b4e1-67129bdcd1ca",
+    "name": "IP",
+    "code": "23CSL501",
+    "credits": 4,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "laboratory",
+    "created_at": "2025-11-08T05:54:09.342Z"
+  },
+  {
+    "id": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+    "name": "CDF",
+    "code": "23CSI987",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 2,
+    "type": "theory",
+    "created_at": "2025-11-08T05:54:51.363Z"
+  },
+  {
+    "id": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+    "name": "Online Course",
+    "code": "23cs099",
+    "credits": 1,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "elective",
+    "created_at": "2025-11-12T08:42:58.396Z"
+  },
+  {
+    "id": "4340b5f1-afb6-4f5e-aa4c-c29947bfa19f",
+    "name": "Mentor",
+    "code": "23PH023",
+    "credits": 1,
+    "department": "CSE",
+    "hours_per_week": 1,
+    "type": "seminar",
+    "created_at": "2025-11-12T08:43:45.103Z"
+  },
+  {
+    "id": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+    "name": "VAC",
+    "code": "23ESL501",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "theory",
+    "created_at": "2025-11-18T12:45:15.579Z"
+  },
+  {
+    "id": "631a5d55-32a6-4b5b-98c9-405ac06291fb",
+    "name": "Library",
+    "code": "23FREE502",
+    "credits": 1,
+    "department": "CSE",
+    "hours_per_week": 1,
+    "type": "extracurricular",
+    "created_at": "2025-11-18T13:17:09.866Z"
+  },
+  {
+    "id": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+    "name": "OOSE",
+    "code": "23CSI501",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "theory",
+    "created_at": "2025-11-18T13:20:19.856Z"
+  },
+  {
+    "id": "da160a33-abd1-4388-8a88-9e3f22b28855",
+    "name": "ADJ/BDA/UIUX",
+    "code": "23cs987",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "project",
+    "created_at": "2025-11-19T04:38:13.485Z"
+  },
+  {
+    "id": "97d59662-658c-47f3-a261-8fe07698a944",
+    "name": "Complier Design",
+    "code": "23CSE098",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "theory",
+    "created_at": "2026-02-27T14:36:38.694Z"
+  },
+  {
+    "id": "0c917902-1b35-4caa-89ba-e8dffab62fbc",
+    "name": "Demo",
+    "code": "D101",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "theory",
+    "created_at": "2026-02-28T04:14:32.217Z"
+  },
+  {
+    "id": "3c4ffa0c-ae23-47fa-a104-149b8b39e227",
+    "name": "Res Prep",
+    "code": "23tre09",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 3,
+    "type": "theory",
+    "created_at": "2026-02-28T04:27:49.557Z"
+  },
+  {
+    "id": "b4dd1b43-def3-4699-a96f-5850e57589a4",
+    "name": "AI",
+    "code": "23cse099",
+    "credits": 3,
+    "department": "CSE",
+    "hours_per_week": 4,
+    "type": "theory",
+    "created_at": "2026-03-23T16:07:35.393Z"
+  }
+]

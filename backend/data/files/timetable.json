@@ -1,0 +1,1038 @@
+{
+  "breaks": [
+    {
+      "label": "Morning Break",
+      "start": "10:30",
+      "end": "10:50",
+      "beforePeriod": 3
+    },
+    {
+      "label": "Lunch Break",
+      "start": "12:20",
+      "end": "13:10",
+      "beforePeriod": 5
+    },
+    {
+      "label": "Evening Break",
+      "start": "14:40",
+      "end": "15:00",
+      "afterPeriod": 6
+    }
+  ],
+  "classGrid": {
+    "46518d8c-8020-463a-ab87-0f74070e8bfe": {
+      "Monday": [
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+          "subjectName": "OOSE",
+          "subjectDisplay": "III Year - OOSE",
+          "teacherId": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+          "teacherName": "Kanagasabapathi ",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+          "subjectName": "OOSE",
+          "subjectDisplay": "III Year - OOSE",
+          "teacherId": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+          "teacherName": "Kanagasabapathi ",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "da160a33-abd1-4388-8a88-9e3f22b28855",
+          "subjectName": "ADJ/BDA/UIUX",
+          "subjectDisplay": "III Year - ADJ/BDA/UIUX",
+          "teacherId": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+          "teacherName": "Prabhu",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "da160a33-abd1-4388-8a88-9e3f22b28855",
+          "subjectName": "ADJ/BDA/UIUX",
+          "subjectDisplay": "III Year - ADJ/BDA/UIUX",
+          "teacherId": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+          "teacherName": "Prabhu",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        }
+      ],
+      "Tuesday": [
+        {
+          "subjectId": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+          "subjectName": "Flat",
+          "subjectDisplay": "III Year - Flat",
+          "teacherId": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+          "teacherName": "Boopathirajan",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+          "subjectName": "Flat",
+          "subjectDisplay": "III Year - Flat",
+          "teacherId": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+          "teacherName": "Boopathirajan",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+          "subjectName": "CDF",
+          "subjectDisplay": "III Year - CDF",
+          "teacherId": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+          "teacherName": "Jayalakshimi",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "da160a33-abd1-4388-8a88-9e3f22b28855",
+          "subjectName": "ADJ/BDA/UIUX",
+          "subjectDisplay": "III Year - ADJ/BDA/UIUX",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        }
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "days": 6,
+  "metadata": {
+    "days": 6,
+    "periodsPerDay": 8,
+    "daysLabels": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "periodLabels": [
+      "09:00-09:45",
+      "09:45-10:30",
+      "10:50-11:35",
+      "11:35-12:20",
+      "13:10-13:55",
+      "13:55-14:40",
+      "15:00-15:45",
+      "15:45-16:30"
+    ],
+    "periodTimes": [
+      {
+        "period": 1,
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "period": 2,
+        "start": "09:45",
+        "end": "10:30"
+      },
+      {
+        "period": 3,
+        "start": "10:50",
+        "end": "11:35"
+      },
+      {
+        "period": 4,
+        "start": "11:35",
+        "end": "12:20"
+      },
+      {
+        "period": 5,
+        "start": "13:10",
+        "end": "13:55"
+      },
+      {
+        "period": 6,
+        "start": "13:55",
+        "end": "14:40"
+      },
+      {
+        "period": 7,
+        "start": "15:00",
+        "end": "15:45"
+      },
+      {
+        "period": 8,
+        "start": "15:45",
+        "end": "16:30"
+      }
+    ],
+    "breaks": [
+      {
+        "label": "Morning Break",
+        "start": "10:30",
+        "end": "10:50",
+        "beforePeriod": 3
+      },
+      {
+        "label": "Lunch Break",
+        "start": "12:20",
+        "end": "13:10",
+        "beforePeriod": 5
+      },
+      {
+        "label": "Evening Break",
+        "start": "14:40",
+        "end": "15:00",
+        "afterPeriod": 6
+      }
+    ],
+    "generatedAt": "2025-11-19T07:20:20.889Z"
+  },
+  "periodTimes": [
+    {
+      "period": 1,
+      "start": "09:00",
+      "end": "09:45"
+    },
+    {
+      "period": 2,
+      "start": "09:45",
+      "end": "10:30"
+    },
+    {
+      "period": 3,
+      "start": "10:50",
+      "end": "11:35"
+    },
+    {
+      "period": 4,
+      "start": "11:35",
+      "end": "12:20"
+    },
+    {
+      "period": 5,
+      "start": "13:10",
+      "end": "13:55"
+    },
+    {
+      "period": 6,
+      "start": "13:55",
+      "end": "14:40"
+    },
+    {
+      "period": 7,
+      "start": "15:00",
+      "end": "15:45"
+    },
+    {
+      "period": 8,
+      "start": "15:45",
+      "end": "16:30"
+    }
+  ],
+  "periodsPerDay": 8,
+  "teacherGrid": {
+    "d5334ee8-030f-47cc-a0ae-39a2d733a7da": {
+      "Monday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Tuesday": [
+        {
+          "subjectId": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+          "subjectName": "Flat",
+          "subjectDisplay": "III Year - Flat",
+          "teacherId": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+          "teacherName": "Boopathirajan",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+          "subjectName": "Flat",
+          "subjectDisplay": "III Year - Flat",
+          "teacherId": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+          "teacherName": "Boopathirajan",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "488a279f-3824-45a1-acd7-a9045c9a9c5d": {
+      "Monday": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "subjectId": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+          "subjectName": "OOSE",
+          "subjectDisplay": "III Year - OOSE",
+          "teacherId": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+          "teacherName": "Kanagasabapathi ",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+          "subjectName": "OOSE",
+          "subjectDisplay": "III Year - OOSE",
+          "teacherId": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+          "teacherName": "Kanagasabapathi ",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        null,
+        null
+      ],
+      "Tuesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "62d28f19-23ec-47c0-b44c-d6532c67f83d": {
+      "Monday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Tuesday": [
+        null,
+        null,
+        {
+          "subjectId": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+          "subjectName": "CDF",
+          "subjectDisplay": "III Year - CDF",
+          "teacherId": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+          "teacherName": "Jayalakshimi",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "0e4461f0-b956-4846-a9be-5054717086e2": {
+      "Monday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Tuesday": [
+        null,
+        null,
+        null,
+        {
+          "subjectId": "da160a33-abd1-4388-8a88-9e3f22b28855",
+          "subjectName": "ADJ/BDA/UIUX",
+          "subjectDisplay": "III Year - ADJ/BDA/UIUX",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "90409fdc-29ce-428c-ad20-b13be5b5192e",
+          "subjectName": "Online Course",
+          "subjectDisplay": "III Year - Online Course",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        }
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "015ec873-d2cd-4b7d-82e1-fe11d18392cd": {
+      "Monday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "subjectId": "da160a33-abd1-4388-8a88-9e3f22b28855",
+          "subjectName": "ADJ/BDA/UIUX",
+          "subjectDisplay": "III Year - ADJ/BDA/UIUX",
+          "teacherId": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+          "teacherName": "Prabhu",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "da160a33-abd1-4388-8a88-9e3f22b28855",
+          "subjectName": "ADJ/BDA/UIUX",
+          "subjectDisplay": "III Year - ADJ/BDA/UIUX",
+          "teacherId": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+          "teacherName": "Prabhu",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        }
+      ],
+      "Tuesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "552c71e6-96ef-4163-bf2e-a23cfa238047": {
+      "Monday": [
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        {
+          "subjectId": "a1f6498f-06ee-41ab-af38-aa6497d573d6",
+          "subjectName": "VAC",
+          "subjectDisplay": "III Year - VAC",
+          "teacherId": "552c71e6-96ef-4163-bf2e-a23cfa238047",
+          "teacherName": "Michael Stalin P",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "lab",
+          "year": "III Year"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "Tuesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Wednesday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Thursday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Friday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "Saturday": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "updatedAt": "2025-11-19T07:34:41.985Z",
+  "verification": {
+    "teachers": {
+      "488a279f-3824-45a1-acd7-a9045c9a9c5d": {
+        "expected": 3,
+        "actual": 2,
+        "match": false
+      },
+      "d5334ee8-030f-47cc-a0ae-39a2d733a7da": {
+        "expected": 3,
+        "actual": 2,
+        "match": false
+      },
+      "62d28f19-23ec-47c0-b44c-d6532c67f83d": {
+        "expected": 3,
+        "actual": 1,
+        "match": false
+      },
+      "0e4461f0-b956-4846-a9be-5054717086e2": {
+        "expected": 6,
+        "actual": 5,
+        "match": false
+      },
+      "015ec873-d2cd-4b7d-82e1-fe11d18392cd": {
+        "expected": 3,
+        "actual": 2,
+        "match": false
+      },
+      "552c71e6-96ef-4163-bf2e-a23cfa238047": {
+        "expected": 4,
+        "actual": 4,
+        "match": true
+      }
+    },
+    "classes": {
+      "46518d8c-8020-463a-ab87-0f74070e8bfe": {
+        "expected": 22,
+        "actual": 16,
+        "match": false
+      }
+    },
+    "conflicts": [
+      {
+        "assignment": {
+          "subjectId": "f27918a1-8295-4d8e-aa8d-c1d19aed9724",
+          "subjectName": "Flat",
+          "subjectDisplay": "III Year - Flat",
+          "teacherId": "d5334ee8-030f-47cc-a0ae-39a2d733a7da",
+          "teacherName": "Boopathirajan",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        "reason": "No available slot found on preferred day Monday for Flat"
+      },
+      {
+        "assignment": {
+          "subjectId": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+          "subjectName": "CDF",
+          "subjectDisplay": "III Year - CDF",
+          "teacherId": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+          "teacherName": "Jayalakshimi",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        "reason": "No available slot found on preferred day Monday for CDF"
+      },
+      {
+        "assignment": {
+          "subjectId": "5a4bfa63-41f7-48c9-af0a-8a7cffa97dca",
+          "subjectName": "CDF",
+          "subjectDisplay": "III Year - CDF",
+          "teacherId": "62d28f19-23ec-47c0-b44c-d6532c67f83d",
+          "teacherName": "Jayalakshimi",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        "reason": "No available slot found on preferred day Monday for CDF"
+      },
+      {
+        "assignment": {
+          "subjectId": "631a5d55-32a6-4b5b-98c9-405ac06291fb",
+          "subjectName": "Library",
+          "subjectDisplay": "III Year - Library",
+          "teacherId": "0e4461f0-b956-4846-a9be-5054717086e2",
+          "teacherName": "Gayathiri S",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        "reason": "No available slot found on preferred day Monday for Library"
+      },
+      {
+        "assignment": {
+          "subjectId": "4340b5f1-afb6-4f5e-aa4c-c29947bfa19f",
+          "subjectName": "Mentor",
+          "subjectDisplay": "III Year - Mentor",
+          "teacherId": "015ec873-d2cd-4b7d-82e1-fe11d18392cd",
+          "teacherName": "Prabhu",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        "reason": "No available slot found on preferred day Monday for Mentor"
+      },
+      {
+        "assignment": {
+          "subjectId": "23f0082a-76b1-4030-8bb4-e987e4a162a0",
+          "subjectName": "OOSE",
+          "subjectDisplay": "III Year - OOSE",
+          "teacherId": "488a279f-3824-45a1-acd7-a9045c9a9c5d",
+          "teacherName": "Kanagasabapathi ",
+          "classId": "46518d8c-8020-463a-ab87-0f74070e8bfe",
+          "className": "III Year CSE C",
+          "type": "theory",
+          "year": "III Year"
+        },
+        "reason": "No available slot found on preferred day Monday for OOSE"
+      }
+    ]
+  },
+  "_id": "current"
+}
